@@ -1,0 +1,241 @@
+export type Lang = "en" | "ja";
+
+export const t = {
+  en: {
+    nav: {
+      links: ["Product", "Pricing", "Docs", "Blog"],
+      signIn: "Sign in",
+      cta: "Get early access",
+    },
+    hero: {
+      badge: "Now in private beta — 200+ teams onboarded",
+      h1a: "Know which AI services",
+      h1b: "you can actually trust.",
+      desc: "Verdex scores every AI service your agents use — for reliability, accuracy, and cost. If a service lets you down, Verdex automatically claims your refund. No manual work.",
+      ctaPrimary: "Get early access →",
+      ctaSecondary: "See how it works",
+    },
+    stats: [
+      { value: "2.4B+", label: "AI service calls checked daily" },
+      { value: "99.97%", label: "Verdex uptime" },
+      { value: "< 4ms", label: "Score delivered in" },
+      { value: "$0", label: "Setup cost" },
+    ],
+    problem: {
+      eyebrow: "The Problem",
+      h2: "Your AI agents are choosing services with no idea if they're reliable.",
+      cards: [
+        {
+          icon: "?",
+          title: "\"99.9% uptime\" is just a promise",
+          desc: "Any AI service can write that on their website. There's no independent source telling you who actually delivers — until something breaks.",
+          color: "text-red-400",
+        },
+        {
+          icon: "✕",
+          title: "Getting a refund takes months",
+          desc: "When a service fails, you're stuck filing tickets, involving lawyers, and waiting — with no guarantee of getting anything back.",
+          color: "text-orange-400",
+        },
+        {
+          icon: "⚠",
+          title: "One bad service can break everything",
+          desc: "If a single service your agent relies on goes down or behaves badly, it can cause a chain of failures across your entire workflow within hours.",
+          color: "text-yellow-400",
+        },
+      ],
+    },
+    features: {
+      eyebrow: "Product",
+      h2: "Everything your agents need\nto pick the right service — every time.",
+      items: [
+        { icon: "◈", title: "Live Reliability Scores", desc: "Every AI service gets a real-time score based on actual performance data from thousands of teams. Not self-reported claims — real usage.", tag: "Core" },
+        { icon: "⚖", title: "Automatic Refunds When Services Fail", desc: "If a service misses its quality promise, Verdex detects it and processes your refund automatically. No tickets. No waiting. No lawyers.", tag: "Refunds" },
+        { icon: "🔐", title: "Independent Ratings You Can Trust", desc: "Verdex is not owned by any AI service provider. We have no reason to favor anyone. That's what makes our scores honest.", tag: "Neutral" },
+        { icon: "⚡", title: "Works With Your Existing Setup", desc: "Add one line of code. Works with LangGraph, CrewAI, AutoGen, and direct API calls. Scores arrive before your agent makes a decision.", tag: "Easy Setup" },
+        { icon: "📊", title: "A Clear Record of Every Decision", desc: "Verdex logs exactly which service was chosen and why. If you ever need to explain your agent's actions to a regulator or auditor, you have proof.", tag: "Audit" },
+        { icon: "🌐", title: "Works With Any AI Protocol", desc: "Whether your agents use MCP, A2A, ACP, or plain HTTP — Verdex supports them all. No need to change how your agents communicate.", tag: "Compatible" },
+      ],
+    },
+    howItWorks: {
+      eyebrow: "How It Works",
+      h2: "4 simple steps.",
+      steps: [
+        { step: "01", title: "Your agent is about to call an AI service", desc: "Before making the call, it checks in with Verdex to get an up-to-date reliability score for that service." },
+        { step: "02", title: "Verdex sends back a score in under 4ms", desc: "You get a score from 0 to 100, a risk level, and a recommendation: proceed, use a backup, or skip entirely." },
+        { step: "03", title: "Your agent picks the best option", desc: "Use the top-rated service, automatically switch to a backup if the first choice looks risky, or stop the call if nothing is reliable." },
+        { step: "04", title: "If a service fails, your refund is handled automatically", desc: "Verdex detects the failure, files the claim on your behalf, and puts the money back in your account — without you lifting a finger." },
+      ],
+    },
+    pricing: {
+      eyebrow: "Pricing",
+      h2: "Simple, transparent pricing.",
+      sub: "Start free. Upgrade when you're ready.",
+      plans: [
+        { name: "Starter", price: "Free", period: "forever", highlight: false, features: ["Up to 1M score checks / month", "Covers top 500 AI services", "7 days of decision history", "Community support"], cta: "Get started free" },
+        { name: "Growth", price: "$499", period: "/ month", highlight: true, features: ["Up to 50M score checks / month", "All 5,800+ AI services covered", "90 days of decision history", "Automatic refunds up to $50K/mo", "Priority support", "Slack integration"], cta: "Start 14-day free trial" },
+        { name: "Enterprise", price: "Custom", period: "", highlight: false, features: ["Unlimited score checks", "Private scoring for your internal agents", "1 year of decision history", "Unlimited automatic refunds", "99.99% uptime guarantee", "Dedicated account manager"], cta: "Talk to us" },
+      ],
+      badge: "Most Popular",
+    },
+    quote: {
+      text: "\"We had 14 external AI services running with no way to know if any of them were reliable. Two weeks after switching to Verdex, our failure rate was down 73%.\"",
+      name: "Marcus T.",
+      role: "Head of AI Infrastructure, Series B Fintech",
+    },
+    faq: {
+      eyebrow: "FAQ",
+      h2: "Questions we hear a lot.",
+      items: [
+        { q: "Does Verdex replace the tools I'm already using?", a: "No — it works alongside them. Your agents still connect to AI services the same way they do now. Verdex just gives them a score before they decide which service to use." },
+        { q: "How does Verdex calculate scores?", a: "We collect anonymized performance data from thousands of teams — things like how often a service responds correctly, how fast it is, and whether its pricing is consistent. The score updates every 60 seconds, and no single team can influence it." },
+        { q: "What if a service disagrees with a failure verdict?", a: "Both sides can submit evidence. We review it and issue a final decision within 24 hours. The whole process is documented publicly so there are no surprises." },
+        { q: "Can Verdex see my agent's data or prompts?", a: "No. We only collect performance signals like response time and error rates. We never see what your agents are asking or what AI services are responding with." },
+        { q: "Which AI services does Verdex cover?", a: "We cover 5,800+ public AI services and we're adding more all the time. Services can also apply to get a Verdex Certified badge, which shows up in their score profile." },
+      ],
+    },
+    waitlist: {
+      eyebrow: "Early Access",
+      h2: "Get early access.",
+      desc: "200+ teams are already using Verdex. Beta spots are limited — sign up now to get priority access and 3 months free on any paid plan.",
+      placeholder: "you@company.com",
+      cta: "Request access →",
+      fine: "No spam. Unsubscribe anytime.",
+      success: "✓ You're on the list. We'll reach out soon.",
+    },
+    footer: {
+      tagline: "© 2026 Verdex Inc. Reliability scores and automatic refunds for AI agents.",
+      links: ["Privacy", "Terms", "Security", "Status"],
+    },
+    verdict: {
+      live: "LIVE",
+      trusted: "Reliable ✓",
+      accuracy: "Accuracy",
+      latency: "Response time",
+      cost: "Cost consistency",
+      sla: "Refund risk",
+      slaVal: "$0 risk",
+      title: "Service Score",
+      proceed: "→ Proceeding with call.",
+    },
+  },
+
+  ja: {
+    nav: {
+      links: ["製品", "料金", "ドキュメント", "ブログ"],
+      signIn: "ログイン",
+      cta: "早期アクセスを申し込む",
+    },
+    hero: {
+      badge: "プライベートベータ募集中 — 200チーム以上が参加",
+      h1a: "どのAIサービスが",
+      h1b: "本当に信頼できるか、わかる。",
+      desc: "Verdexは、AIエージェントが使うすべてのAIサービスを信頼性・精度・コストの観点でスコアリングします。サービスが約束を果たせなければ、自動で返金を処理。手動対応は一切不要です。",
+      ctaPrimary: "早期アクセスを申し込む →",
+      ctaSecondary: "仕組みを見る",
+    },
+    stats: [
+      { value: "24億+", label: "1日あたりのAIサービス評価数" },
+      { value: "99.97%", label: "Verdexの稼働率" },
+      { value: "4ms以内", label: "スコアの応答速度" },
+      { value: "¥0", label: "初期費用" },
+    ],
+    problem: {
+      eyebrow: "課題",
+      h2: "AIエージェントは、どのサービスが信頼できるかわからないまま動いている。",
+      cards: [
+        {
+          icon: "?",
+          title: "「稼働率99.9%」はただの宣伝文句",
+          desc: "どのAIサービスもホームページにそう書けます。実際に約束を守っているかを独立した立場で確認できる情報源が、今はありません。",
+          color: "text-red-400",
+        },
+        {
+          icon: "✕",
+          title: "返金を受け取るまで何ヶ月もかかる",
+          desc: "サービスが失敗したとき、問い合わせ対応・法的手続き・長い待機が待っています。結局、何も返ってこないケースがほとんどです。",
+          color: "text-orange-400",
+        },
+        {
+          icon: "⚠",
+          title: "1つのサービスの障害が全体を止める",
+          desc: "エージェントが依存するサービスの1つが不具合を起こすと、数時間でワークフロー全体に影響が広がります。気づいたときには手遅れです。",
+          color: "text-yellow-400",
+        },
+      ],
+    },
+    features: {
+      eyebrow: "製品",
+      h2: "AIエージェントが正しいサービスを\n選び続けるために。",
+      items: [
+        { icon: "◈", title: "リアルタイムの信頼性スコア", desc: "数千チームの実際の利用データをもとに、すべてのAIサービスをリアルタイムでスコアリング。サービス側の自己申告ではなく、実績に基づく数字です。", tag: "コア機能" },
+        { icon: "⚖", title: "サービス失敗時の自動返金", desc: "サービスが品質基準を満たさなかった場合、Verdexが自動で検知・返金処理を行います。問い合わせ不要、待ち時間ゼロ。", tag: "自動返金" },
+        { icon: "🔐", title: "中立な第三者によるスコア", desc: "VerdexはどのAIサービス会社とも資本関係がありません。えこひいきなし。だからスコアが信頼できます。", tag: "中立性" },
+        { icon: "⚡", title: "既存の環境にそのまま追加できる", desc: "コード1行で導入完了。LangGraph、CrewAI、AutoGen、直接のAPIコールにも対応。エージェントが判断を下す前にスコアが届きます。", tag: "簡単導入" },
+        { icon: "📊", title: "すべての判断を記録・証明できる", desc: "どのサービスをなぜ選んだか、Verdexがすべてのログを保存します。規制当局や監査対応が必要になったとき、根拠をすぐに提示できます。", tag: "監査対応" },
+        { icon: "🌐", title: "あらゆる接続方式に対応", desc: "MCP、A2A、ACP、通常のHTTPなど、エージェントがどの方式で通信していてもVerdexはそのまま使えます。接続方式を変える必要はありません。", tag: "互換性" },
+      ],
+    },
+    howItWorks: {
+      eyebrow: "仕組み",
+      h2: "たった4ステップ。",
+      steps: [
+        { step: "01", title: "エージェントがAIサービスを呼び出す直前", desc: "外部のAIサービスに接続する前に、そのサービスの最新スコアをVerdexに問い合わせます。" },
+        { step: "02", title: "4ms以内にスコアが返ってくる", desc: "0〜100のスコア、リスクレベル、推奨アクション（そのまま進む・代替に切り替える・中断する）が届きます。" },
+        { step: "03", title: "エージェントが最善の選択をする", desc: "最もスコアの高いサービスを使う、リスクが高ければ自動でバックアップに切り替える、など。すべて自動で判断されます。" },
+        { step: "04", title: "サービスが失敗したら、返金も自動", desc: "Verdexが問題を検知し、返金申請を代行して、アカウントに振り込みます。あなたは何もしなくていい。" },
+      ],
+    },
+    pricing: {
+      eyebrow: "料金",
+      h2: "シンプルで、わかりやすい料金。",
+      sub: "無料から始めて、必要になったらアップグレード。",
+      plans: [
+        { name: "スターター", price: "無料", period: "ずっと無料", highlight: false, features: ["月100万回までスコア確認できる", "主要500サービスをカバー", "判断履歴7日間保存", "コミュニティサポート"], cta: "無料で始める" },
+        { name: "グロース", price: "¥75,000", period: "/ 月", highlight: true, features: ["月5,000万回までスコア確認できる", "5,800以上の全サービスをカバー", "判断履歴90日間保存", "自動返金 最大750万円/月", "優先サポート", "Slack連携"], cta: "14日間無料で試す" },
+        { name: "エンタープライズ", price: "要相談", period: "", highlight: false, features: ["スコア確認 無制限", "社内エージェント専用のスコア管理", "判断履歴1年間保存", "自動返金 上限なし", "稼働率99.99%を保証", "専任担当者がつく"], cta: "お問い合わせ" },
+      ],
+      badge: "人気 No.1",
+    },
+    quote: {
+      text: "「14の外部AIサービスを使っていましたが、どれが信頼できるか把握できていませんでした。Verdexを導入して2週間で、エージェントの障害発生率が73%下がりました。」",
+      name: "Marcus T.",
+      role: "AIインフラ責任者、Series B フィンテック企業",
+    },
+    faq: {
+      eyebrow: "よくある質問",
+      h2: "よく聞かれること。",
+      items: [
+        { q: "今使っているツールと置き換える必要がありますか？", a: "いいえ、そのまま追加で使えます。エージェントのAIサービスへの接続方法は変わりません。Verdexは「どのサービスを使うか」を判断するためのスコアを提供するだけです。" },
+        { q: "スコアはどうやって計算しますか？", a: "数千チームの匿名化された実績データ（正答率・応答速度・料金の安定性など）をもとに算出し、60秒ごとに更新しています。特定のチームがスコアを操作することはできません。" },
+        { q: "返金の判定に納得できない場合はどうなりますか？", a: "サービス側・ユーザー側の双方が証拠を提出できます。24時間以内に最終判断を下し、結果を通知します。判断プロセスは公開されているので、不透明さはありません。" },
+        { q: "エージェントのデータや質問内容は見られますか？", a: "見ません。Verdexが収集するのは応答時間やエラー率などのパフォーマンス指標のみです。エージェントが何を尋ね、AIサービスが何を答えたかは一切見えません。" },
+        { q: "どのAIサービスが対象ですか？", a: "現在5,800以上の公開AIサービスをカバーし、随時追加しています。サービス提供者はVerdex認証バッジを申請でき、取得するとスコアページに表示されます。" },
+      ],
+    },
+    waitlist: {
+      eyebrow: "早期アクセス",
+      h2: "今すぐ申し込む。",
+      desc: "すでに200チーム以上が使っています。ベータ期間中の枠は限定です。今申し込むと、有料プランが3ヶ月間無料になります。",
+      placeholder: "you@company.com",
+      cta: "アクセスを申し込む →",
+      fine: "スパムなし。いつでも退会できます。",
+      success: "✓ 登録完了しました。近日中にご連絡します。",
+    },
+    footer: {
+      tagline: "© 2026 Verdex Inc. AIエージェントのための信頼性スコアと自動返金サービス。",
+      links: ["プライバシー", "利用規約", "セキュリティ", "ステータス"],
+    },
+    verdict: {
+      live: "ライブ",
+      trusted: "信頼できる ✓",
+      accuracy: "正答率",
+      latency: "応答速度",
+      cost: "料金の安定性",
+      sla: "返金リスク",
+      slaVal: "¥0",
+      title: "サービススコア",
+      proceed: "→ 呼び出しを実行します。",
+    },
+  },
+} as const;
